@@ -10,4 +10,4 @@
 9. Ignore createdAt, updatedAt, createdBy, updatedBy for now in DB operations
 10. use camelCase for method names, file names and variable names,
 11. Use const instead of var and let, incase if we not changing its value anywhere
-12. 
+12. Do not return `createdAt, updatedAt, createdBy, updatedBy` in response as we are not using anywhere
